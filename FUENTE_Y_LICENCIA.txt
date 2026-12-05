@@ -1,0 +1,9 @@
+FUENTE DE DATOS Y LICENCIA
+
+Bank Marketing, UCI Machine Learning Repository.
+Autores: Sérgio Moro, Paulo Cortez y Paulo Rita.
+DOI: 10.24432/C5K306
+https://archive.ics.uci.edu/dataset/222/bank+marketing
+Licencia declarada por UCI: Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Este proyecto académico cita y conserva la atribución de la fuente. La descripción de UCI no declara explícitamente que los registros sean sintéticos.
